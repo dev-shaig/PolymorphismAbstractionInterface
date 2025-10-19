@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|c:\\users\\user\\desktop\\c#\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|solutionrelative:polymorphism,abstraction, interface, namespace, dll\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|c:\\users\\user\\desktop\\c#\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\calculator\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|solutionrelative:polymorphism,abstraction, interface, namespace, dll\\calculator\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|c:\\users\\user\\desktop\\c#\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|solutionrelative:polymorphism,abstraction, interface, namespace, dll\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|c:\\users\\user\\desktop\\c#\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\models\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|solutionrelative:polymorphism,abstraction, interface, namespace, dll\\models\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|c:\\users\\user\\desktop\\c#\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\models\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|solutionrelative:polymorphism,abstraction, interface, namespace, dll\\models\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|c:\\users\\user\\desktop\\c#\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\models\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|solutionrelative:polymorphism,abstraction, interface, namespace, dll\\models\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|c:\\users\\user\\desktop\\c#\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\polymorphism,abstraction, interface, namespace, dll\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBAC41DB-BF6D-422A-8BE5-D4FF3214C552}|Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL.csproj|solutionrelative:polymorphism,abstraction, interface, namespace, dll\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculation.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Calculator\\Calculation.cs",
+              "RelativeDocumentMoniker": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Calculator\\Calculation.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Calculator\\Calculation.cs",
+              "RelativeToolTip": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Calculator\\Calculation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:43:39.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Person.cs",
+              "RelativeToolTip": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:27:08.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "test1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\test1.cs",
+              "RelativeDocumentMoniker": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\test1.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\test1.cs",
+              "RelativeToolTip": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:21:27.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Dog.cs",
+              "RelativeDocumentMoniker": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Dog.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Dog.cs",
+              "RelativeToolTip": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Dog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:12:20.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bird.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Bird.cs",
+              "RelativeDocumentMoniker": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Bird.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Bird.cs",
+              "RelativeToolTip": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Bird.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:12:19.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Animal.cs",
+              "RelativeDocumentMoniker": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Animal.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Animal.cs",
+              "RelativeToolTip": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Models\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:12:18.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Program.cs",
+              "RelativeDocumentMoniker": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Polymorphism,Abstraction, Interface, Namespace, DLL\\Program.cs",
+              "RelativeToolTip": "Polymorphism,Abstraction, Interface, Namespace, DLL\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:44:24.321Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
